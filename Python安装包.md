@@ -3,4 +3,4 @@
 3. python -m pip install package
 4. pip install packagename.whl
 5. packagename.py setup
-6.python setup.py install
+6. python setup.py install
